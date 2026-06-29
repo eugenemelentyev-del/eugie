@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predictable Sales - Консалтинг по продажам</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Predictable Sales</div>
+            <ul class="nav-links">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#approach">Подход</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero секция -->
+    <section class="hero">
+        <div class="container">
+            <h1>Предсказуемые продажи для вашего бизнеса</h1>
+            <p>Помогаю компаниям построить отделы продаж, которые работают как часовой механизм</p>
+            <button class="cta-button" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Начать консультацию</button>
+        </div>
+    </section>
+
+    <!-- О вас -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Меня зовут Евгений, и я специализируюсь на построении и масштабировании отделов продаж.</p>
+                    <p>За последние годы я помог более чем 20 компаниям:</p>
+                    <ul class="benefits-list">
+                        <li>Организовать процессы продаж</li>
+                        <li>Нанять и обучить команду</li>
+                        <li>Внедрить CRM системы</li>
+                        <li>Увеличить конверсию лидов</li>
+                        <li>Построить стабильный pipeline</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Мои услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Аудит отдела продаж</h3>
+                    <p>Анализ текущих процессов, выявление узких мест и рекомендации по оптимизации</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👥</div>
+                    <h3>Построение команды</h3>
+                    <p>Помощь с наймом, структурированием ролей и организацией процессов</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Обучение команды</h3>
+                    <p>Воркшопы и менторинг для ваших менеджеров и продавцов</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Внедрение CRM</h3>
+                    <p>Выбор и настройка системы управления, обучение команды</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подход -->
+    <section id="approach" class="approach">
+        <div class="container">
+            <h2>Мой подход</h2>
+            <div class="approach-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Диагностика</h3>
+                    <p>Понимаю вашу ситуацию и цели</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Планирование</h3>
+                    <p>Разрабатываю стратегию развития</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Реализация</h3>
+                    <p>Помогаю внедрить изменения</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Результаты</h3>
+                    <p>Отслеживаем метрики и улучшаем</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Свяжитесь со мной</h2>
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваша почта" required>
+                    <textarea placeholder="Расскажите о вашем бизнесе" rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Отправить</button>
+                </form>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+                    <p><strong>Telegram:</strong> <a href="#">@yourhandle</a></p>
+                    <p><strong>LinkedIn:</strong> <a href="#">Your Profile</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Predictable Sales. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
